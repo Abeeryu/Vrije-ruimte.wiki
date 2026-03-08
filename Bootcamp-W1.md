@@ -11,9 +11,10 @@ Eigenaarschap Adobe certificaat
 Feedbsck evenredig verdeeld open: Feedback tijdens het week
 
 slogan
-maken onderdeel niet alleen onderzoek!
+
 idee first zonder AI
 Posters, website, video. Moet maatschapelijk zijn!
+
 Campgne tactieken:
 Shockeren:
 Opvallen door iets onerwachtes, grens opzoekend confronterend
@@ -62,6 +63,8 @@ Jongeren die vroeg beginnen met vapen in Amsterdam, en raken snel verslaafd in n
 ## Slogan:
 Het stopt niet vanzelf.
 
+Dinsdag 03/03/2026
+
 ## Ideeën (TOP 10):
 1. Een jongeren die een vape vasthoudt, maar uit de vape komt een draad die zich om zijn nek wikkelt.
 2. Jongere zegt: ik vape alleen soms, dan het verschijnt dat hij op elke pauze op school, in park, op busstations, steads vaker vapen.
@@ -90,6 +93,8 @@ https://www.trimbos.nl/actueel/nieuws/jongeren-die-vapen-onderschatten-het-risic
 https://www.amsterdamsdagblad.nl/algemeen/onderzoek-vapen-steeds-populairder-onder-noord-hollandse-jongeren
 https://calvijncollege.amsterdam/weet-jij-deze-feiten-over-vapen/
 https://www.tabaknee.nl/nieuws/ondertussen-in-het-buitenland/item/3299-onderzoek-laat-zien-dat-vapen-voor-tieners-een-gateway-naar-roken-is
+
+05/02/2026
 
 ## Crossmediaschema:
 We gaan poster en video maken en we gaan dat gebruiken op:
