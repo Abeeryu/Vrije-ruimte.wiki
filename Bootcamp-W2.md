@@ -2,18 +2,18 @@
 
 ## AI-tools & Dynamische Content
 
-Dynamische Content
+**Dynamische Content:**
 
 Content die zich automatisch aanpast aan de gebruiker, context of situatie waarin deze wordt
 bekeken. De inhoud wordt afgestemd op bijvoorbeeld het profiel, gedrag of de voorkeuren van de
 gebruiker, zodat de boodschap relevanter wordt.
 
-Campgane:
+**Campgane:**
 
 Verschillende media-uitingen (beeld, tekst, audio en video) die een samenhangend geheel
 vormen (= crossmediaal) en gebaseerd zijn op strategie, middelen, content en acties.
 
-Copywriting:
+**Copywriting:**
 
 het schrijven van overtuigende teksten met als doel mensen aan te zetten tot actie.
 
