@@ -28,4 +28,10 @@ Dit is wat heb ik gedaan:
 
 Dit is wat heb ik ontvangen:
 
+Daarna hebben we dit bespreken met de coach en dat wat heeft hij gezegd.
 
+## Feedback voor de groep
+
+Mooie concrete overeenkomst. Jullie geven zelf aan wat meer op de planning en verdeling willen letten.
+Deel ontwikkeldoelen als je elkaar daarbij kan helpen.
+Je kan de uitkomsten van de persoonlijkheidstest nog toevoegen.
