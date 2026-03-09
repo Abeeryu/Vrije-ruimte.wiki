@@ -65,7 +65,7 @@ Het stopt niet vanzelf.
 
 Dinsdag 03/03/2026
 
-## Ideeën (TOP 10):
+## Mijn ideeën:
 1. Een jongeren die een vape vasthoudt, maar uit de vape komt een draad die zich om zijn nek wikkelt.
 2. Jongere zegt: ik vape alleen soms, dan het verschijnt dat hij op elke pauze op school, in park, op busstations, steads vaker vapen.
 3. Zonder vape: kind active en vrolijk. Met vape: kind moe en chagrijnig.
