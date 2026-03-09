@@ -100,6 +100,16 @@ De doelgroep van de campagne is jongeren van 12–18 jaar. Daarom heb ik bewust 
 
 Daarnaast heb ik verschillende varianten getest (illustratie vs. realistische fotografie). Uiteindelijk bleek realistische fotografie met echte jongeren beter te passen bij het serieuze onderwerp.
 
+Verschillende varianten:
+
+![task_01kh23edanejnv99axp85y9pmt_1770671029_img_1](https://github.com/user-attachments/assets/1b3a705e-aa20-48bc-a513-eefd14b05772)
+
+![task_01kh29mtbmep3s1kgkj1rem1r3_1770677565_img_1](https://github.com/user-attachments/assets/92d2af7a-188b-41ff-ae2a-155a812834ef)
+
+![task_01kh5235c0expv4t38caq1y9zb_1770770271_img_1](https://github.com/user-attachments/assets/8fe3f1dc-183a-4ad6-987a-36caded7e281)
+
+![task_01kh52gq33fvns6n3nm5z36wbv_1770770747_img_1](https://github.com/user-attachments/assets/b5bcb2cd-f866-49fd-8993-baf8a7c2ecc5)
+
 ## Bronnen:
 https://www.trimbos.nl/actueel/nieuws/jongeren-die-vapen-onderschatten-het-risico-op-verslaving/
 https://www.amsterdamsdagblad.nl/algemeen/onderzoek-vapen-steeds-populairder-onder-noord-hollandse-jongeren
