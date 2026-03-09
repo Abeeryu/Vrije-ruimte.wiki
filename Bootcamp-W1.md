@@ -94,6 +94,18 @@ https://www.amsterdamsdagblad.nl/algemeen/onderzoek-vapen-steeds-populairder-ond
 https://calvijncollege.amsterdam/weet-jij-deze-feiten-over-vapen/
 https://www.tabaknee.nl/nieuws/ondertussen-in-het-buitenland/item/3299-onderzoek-laat-zien-dat-vapen-voor-tieners-een-gateway-naar-roken-is
 
+## Doelgroep:
+
+De doelgroep van de campagne is jongeren van 12–18 jaar. Daarom heb ik bewust gekozen voor een tone of voice die:
+
+- niet shamed
+
+- herkenbaar is voor jongeren
+
+- serieus maar begrijpelijk blijft
+
+Daarnaast heb ik verschillende varianten getest (illustratie vs. realistische fotografie). Uiteindelijk bleek realistische fotografie met echte jongeren beter te passen bij het serieuze onderwerp.
+
 05/02/2026
 
 ## Crossmediaschema:
