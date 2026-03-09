@@ -63,15 +63,46 @@ Jongeren die vroeg beginnen met vapen in Amsterdam, en raken snel verslaafd in n
 ## Slogan:
 Het stopt niet vanzelf.
 
-Dinsdag 03/03/2026
+## Dinsdag 03/03/2026
 
-## Mijn ideeën:
+## Brainstormmethode (Force to fit):
+
+Bedenk een getal tussen de 1-5 (kies een ander getal
+dan je duo)
+• Je moet een idee bedenken met het product/voorwerp
+dat correspondeert met jouw getal
+→ https://www.randomlists.com/things
+
+## Brainstormmethode (Different eye):
+
+Hierna volgt een persoon en merk. Kies één van deze
+en probeer vanuit het perspectief van die persoon/dat
+merk ideeën te genereren.
+
+![shared image (8)](https://github.com/user-attachments/assets/774fcb34-6f74-43cd-b78c-461cb4fdd755)
+
+## Denken
+
+Breng je ideeën in kaart en presenteer je favoriete
+ideeën aan je duo.
+Vul eventueel aan met andere ideeën die je hebt.
+• Kom samen tot een top 10 van ideeën en schrijf deze
+uit in een Word-document.
+
+Voor deze campagne zijn verschillende creatieve ideeën bedacht om het probleem van jongeren die vroeg beginnen met vapen zichtbaar te maken. Voorbeelden zijn:
+
 1. Een jongeren die een vape vasthoudt, maar uit de vape komt een draad die zich om zijn nek wikkelt.
+
 2. Jongere zegt: ik vape alleen soms, dan het verschijnt dat hij op elke pauze op school, in park, op busstations, steads vaker vapen.
+
 3. Zonder vape: kind active en vrolijk. Met vape: kind moe en chagrijnig.
+
 4. Bol gaat een poster maken voor ouders om op hun kinderen te letten en direct in te grijpen als ze zien dat zij vapen.
+
 5. Soms het is beter om een cat te hebben dan een vriend die gebruik maakt van vapen.
+
 6. Artis gaat poster maken voor bijv ‘monkey’ die wilt niet vapen, omdat hij weet dat het niet goed is.
+
 7. Groep jongeren met slechts een vape. Tekst: Niet iedereen doet het, Laat je niet meeslepen. Meedoen is geen keuze — stoppen wel.
 
 ## Favoriet ideeen:
@@ -119,6 +150,7 @@ https://www.tabaknee.nl/nieuws/ondertussen-in-het-buitenland/item/3299-onderzoek
 05/02/2026
 
 ## Crossmediaschema:
+
 We gaan poster en video maken en we gaan dat gebruiken op:
 1.	Offline activatie: poster
 2.	Insta stories
@@ -126,5 +158,6 @@ We gaan poster en video maken en we gaan dat gebruiken op:
 4.	Youtube shorts
 5.	Tiktok trends
 
+![shared image (7)](https://github.com/user-attachments/assets/c2f26808-2f68-4a30-97af-206155277192)
 
-
+![shared image (6)](https://github.com/user-attachments/assets/3e64f2e2-86a9-45bc-855a-205d6ddd6660)
