@@ -41,6 +41,7 @@ het schrijven van overtuigende teksten met als doel mensen aan te zetten tot act
 Nano Banana, Midjourney, Leonardo, Dall-e, Grok
 
 **Video tools**
+
 Veo 3.1, Sora, Runway, Kling, Hailuo, Pika
 
 ## Expermenteren met verschillende AI tools voor img en video:
