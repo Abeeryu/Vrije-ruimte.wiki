@@ -51,7 +51,7 @@ Waarde geven via tips, stappenplan. uitleg: trekt aandacht zonder hard te verkop
 De opdracht is om een campagne te maken met AI. We moeten met duo’s een creatieve en impactvolle SIRE campagne met behulp van generatieve AI voor het maatschappelijk onderwerp maken.
 Docenten hebben we al verdeeld in teams, en ik ga met Bram werken.
 Ik had zelf een onderwerp over racisme en hij over woningnood, maar later hebben we voor woningnood gekozen.
-Toen we een feedback hebben gekregen over ons werk, het blijkt dat we niet echt een maatschappelijk probleem aanbieden, dus mensen kunnen hier niks doen. Daarom hebben we voor een andere opdracht gekozen die heeft te maken met jongeren die vroeg beginnen met vapen.
+Toen we een feedback hebben gekregen over ons werk, het blijkt dat we niet echt een maatschappelijk probleem aanbieden, dus mensen kunnen hier niks doen. Daarom hebben we voor een andere concept gekozen die heeft te maken met jongeren die vroeg beginnen met vapen.
 
 ## Campagne tactieken:
 1. Emotionele storytelling
