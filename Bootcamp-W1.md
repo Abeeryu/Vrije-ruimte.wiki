@@ -88,12 +88,6 @@ Jongeren gebruiken vapes steeds vaker, wat blijkt uit verschillende onderzoeken:
 Uit een Trimbos monitor blijkt dat bijna 40 % van de jongeren die maandelijks vapen niet weet of er nicotine in hun e sigaret zit, terwijl meer dan twee derde zich niet verslaafd voelt, ondanks dat nicotine zeer verslavend is en schadelijk voor de ontwikkeling van de hersenen.
 Onderzoeken en voorlichtingsmateriaal benadrukken dat nicotine verslavend is, de hersenontwikkeling kan verstoren en dat jongeren vaak beginnen door smaakjes, nieuwsgierigheid of sociale invloed. Hierdoor onderschatten veel jongeren de risico’s van vapen, wat kan leiden tot langdurig gebruik en gezondheidsproblemen.
 
-## Bronnen:
-https://www.trimbos.nl/actueel/nieuws/jongeren-die-vapen-onderschatten-het-risico-op-verslaving/
-https://www.amsterdamsdagblad.nl/algemeen/onderzoek-vapen-steeds-populairder-onder-noord-hollandse-jongeren
-https://calvijncollege.amsterdam/weet-jij-deze-feiten-over-vapen/
-https://www.tabaknee.nl/nieuws/ondertussen-in-het-buitenland/item/3299-onderzoek-laat-zien-dat-vapen-voor-tieners-een-gateway-naar-roken-is
-
 ## Doelgroep:
 
 De doelgroep van de campagne is jongeren van 12–18 jaar. Daarom heb ik bewust gekozen voor een tone of voice die:
@@ -105,6 +99,12 @@ De doelgroep van de campagne is jongeren van 12–18 jaar. Daarom heb ik bewust 
 - serieus maar begrijpelijk blijft
 
 Daarnaast heb ik verschillende varianten getest (illustratie vs. realistische fotografie). Uiteindelijk bleek realistische fotografie met echte jongeren beter te passen bij het serieuze onderwerp.
+
+## Bronnen:
+https://www.trimbos.nl/actueel/nieuws/jongeren-die-vapen-onderschatten-het-risico-op-verslaving/
+https://www.amsterdamsdagblad.nl/algemeen/onderzoek-vapen-steeds-populairder-onder-noord-hollandse-jongeren
+https://calvijncollege.amsterdam/weet-jij-deze-feiten-over-vapen/
+https://www.tabaknee.nl/nieuws/ondertussen-in-het-buitenland/item/3299-onderzoek-laat-zien-dat-vapen-voor-tieners-een-gateway-naar-roken-is
 
 05/02/2026
 
