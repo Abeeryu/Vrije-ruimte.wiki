@@ -30,7 +30,7 @@ Dit is wat heb ik ontvangen:
 
 Daarna hebben we dit bespreken met de coach en dat wat heeft hij gezegd.
 
-## Feedback voor de groep
+## Feedback voor de groep over het werk in algamene:
 
 Mooie concrete overeenkomst. Jullie geven zelf aan wat meer op de planning en verdeling willen letten.
 Deel ontwikkeldoelen als je elkaar daarbij kan helpen.
