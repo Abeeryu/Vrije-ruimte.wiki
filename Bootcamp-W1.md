@@ -92,11 +92,11 @@ Onderzoeken en voorlichtingsmateriaal benadrukken dat nicotine verslavend is, de
 
 De doelgroep van de campagne is jongeren van 12–18 jaar. Daarom heb ik bewust gekozen voor een tone of voice die:
 
-- niet shamed
+- Niet shamed
 
-- herkenbaar is voor jongeren
+- Herkenbaar is voor jongeren
 
-- serieus maar begrijpelijk blijft
+- Serieus maar begrijpelijk blijft
 
 Daarnaast heb ik verschillende varianten getest (illustratie vs. realistische fotografie). Uiteindelijk bleek realistische fotografie met echte jongeren beter te passen bij het serieuze onderwerp.
 
