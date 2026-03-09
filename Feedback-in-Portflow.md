@@ -138,7 +138,7 @@ Het kopje “Privacy” is nog te summier en moet concreter en duidelijker worde
 
 - De opmaak zo aanpassen dat het onderdeel visueel sterker aanwezig is.
 
-## W4, Eerste feedback:
+## W5, Eerste feedback:
 
 **• Wat is jouw (leer)vraag en aan wie heb je deze gesteld?**
 
@@ -175,7 +175,7 @@ De feedback gaf nieuwe creatieve mogelijkheden voor de toepassing van de Custome
 
 - Blijven checken of nieuwe ideeën aansluiten bij de structuur en duidelijkheid van de bestaande Customer Journey.
 
-## W4, Tweede feedback:
+## W5, Tweede feedback:
 
 **• Wat is jouw (leer)vraag en aan wie heb je deze gesteld?**
 
