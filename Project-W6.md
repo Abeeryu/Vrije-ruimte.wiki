@@ -188,3 +188,115 @@ Gebruikers die interesse tonen in duurzame beauty zien advertenties waarin wordt
 [Wat is een dynamic content? - OMA legt het uit!](https://onlinemarketingagency.nl/marketingtermen/dynamic-content/)
 
 [ChatGPT](https://chatgpt.com/)
+
+# Dinsdag 10/03/2026
+
+## AI en Nudging
+
+## Nudging
+
+Vorm van beïnvloeding
+
+• Het (1) opzettelijk veranderen van het gedrag van mensen op (2) voorspelbare wijze (3) zonder opties te verbieden of (4) economische prikkels ingrijpend te veranderen (Thaler & Sunstein, 2008)
+
+• Nudges richten zich (vaak) op niet-rationele psychologische mechanismen
+
+• Gedrag sturen door keuzes makkelijker of moeilijker te maken, zonder dwang, om “goede” dingen te laten gebeuren
+
+### Voorbeelden:
+
+• Populairste keuze
+• Als beste getest door de Consumentenbond
+• Nog maar drie exemplaren
+• Alleen vandaag nog korting
+
+### Waarom Nudging?
+
+• Omdat het werkt!
+• Soms is het ook onvermijdelijk...
+• Je kunt de gebruiker sturen naar gewenst gedrag
+→ En dat wil je als marketeer!
+
+### Wanneer slecht?
+
+• Nudging wordt over het algemeen niet gezien als iets
+slechts
+• Maar iemand bepaald voor jou wat het gewenste
+resultaat is... dus ethiek?
+ 
+## Dark Patterns:
+
+trucjes die gebruikt worden op websites en apps om je dingen te laten doen die je niet van plan was, zoals iets kopen of je aanmelden voor iets
+→ “Evil nudging”
+
+## Opdracht:
+
+<img width="1190" height="512" alt="image" src="https://github.com/user-attachments/assets/b65a1f06-4ccb-472f-9108-10a08d32b171" />
+
+### Gevolgen op de gebruiker:
+
+Schrijf in tweetallen de mogelijk (negatieve)gevolgen op:
+
+**Booking.com geeft aan dat je snel moet boeken omdat er nog maar 2 kamers beschikbaar zijn in het hotel van je keuze.**
+- Je boekt impulsief een te duur kamer
+- Je voelt druk om snel te beslissen.
+- Je ziet vast op bepaalde tijd.
+
+**TikTok beveelt op je basis van jouw interesse in sportcontent nu ook video’s dieten aan.**
+- Je kunt ongezonde of extreme diëten gaan geloven.
+- Het kan zorgen voor onzekerheid over je lichaam.
+
+**Op Snapshat zie je dat al je vrienden op een feestje zijn, terwijl je thuis bent.**
+- Je kunt je buitengesloten of verdrietig voelen.
+- Het kan leiden tot FOMO (fear of missing out).
+
+**UberEats stuurt een berichtje dat het resturant waar je laatste besteld hebt een aanbieding heeft.**
+- Je wordt verleid om weer eten te bestellen.
+- Je geeft misschien meer geld uit en eet mogelijk ongezonder.
+
+**Je ziet de mededeling “ik hoef niet slim te worden” staan op de nee-knop bij een te downloaden e-book.**
+- Je voelt je schuldig of onder druk om het boek te downloaden.
+- Dit is een vorm van manipulatie (dark pattern).
+
+## Opdracht 2:
+
+<img width="1344" height="660" alt="image" src="https://github.com/user-attachments/assets/d1a2bffc-1f8f-49de-a776-b3a1b7a14e4a" />
+
+### Wie is verantwoordelijk?
+
+**1. Booking.com geeft aan dat je snel moet boeken omdat er nog maar 2 kamers beschikbaar zijn in het hotel van je keuze.**
+**Gevolg:** Je boekt impulsief een te dure kamer.
+**Bedoeld door het platform?** Ja, waarschijnlijk.
+**Redelijkerwijs te voorspellen?** Ja, dit soort meldingen creëert tijdsdruk.
+**Ethiek:** Twijfelachtig/ mogelijk onethisch omdat het mensen onder druk zet.
+**Wie verantwoordelijk?** Vooral het platform (designer/bedrijf), omdat ze deze strategie bewust gebruiken.
+
+**2. TikTok beveelt op je basis van jouw interesse in sportcontent nu ook video’s dieten aan.**
+**Gevolg:** Je wordt onzekerder omdat anderen extreme diëten volgen.
+**Bedoeld door het platform?** Niet direct bedoeld om onzeker te maken.
+**Redelijkerwijs te voorspellen? **Ja, algoritmes die extreme content pushen kunnen dit effect hebben.
+**Ethiek: **Twijfelachtig, omdat het mentale gezondheid kan beïnvloeden.
+**Wie verantwoordelijk? **TikTok deels verantwoordelijk omdat hun algoritme dit kan versterken.
+
+
+**2. Op Snapchat zie je dat al je vrienden op een feestje zijn, terwijl je thuis bent.**
+**Gevolg: **Jij voelt je buitengesloten.
+**Bedoeld door het platform?** Nee.
+**Redelijkerwijs te voorspellen?** Ja, sociale media kunnen FOMO veroorzaken.
+**Ethiek:** Niet per se onethisch, maar wel een bekend effect.
+**Wie verantwoordelijk?** Minder verantwoordelijkheid van het platform; het is vooral een sociaal effect.
+
+**4. UberEats stuurt een berichtje dat het resturant waar je laatste besteld hebt een aanbieding heeft.**
+**Gevolg: **Je bestelt eten terwijl je dat eigenlijk niet wilde.
+**Bedoeld door het platform?** Ja, marketing om je te laten bestellen.
+**Redelijkerwijs te voorspellen? **Ja.
+**Ethiek:** Marketingtechniek, maar kan manipulatief zijn.
+**Wie verantwoordelijk?** UberEats en de designers van de notificaties.
+
+**5. Je ziet de mededeling “ik hoef niet slim te worden” staan op de nee-knop bij een te downloaden e-book.**
+**Gevolg:** Je voelt je schuldig en downloadt toch de e-book.
+**Bedoeld door het platform?** Ja. Dit heet confirmshaming.
+**Redelijkerwijs te voorspellen?** Ja.
+**Ethiek: **Onethisch omdat het de gebruiker manipuleert.
+**Wie verantwoordelijk?** De designers / het bedrijf dat de interface heeft gemaakt.
+
