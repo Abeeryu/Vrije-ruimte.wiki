@@ -57,6 +57,13 @@ Wat kan je hier vinden:
 
 [samenwerking definitief.docx](https://github.com/user-attachments/files/26183380/samenwerking.definitief.docx)
 
+## Opdrachtgevers:
+
+Ik heb Loreal gekozen als opdrachtgever.
+
+### Briefing:
+
+[Briefing L'Oréal – Giving new life to “I'm worth it” in today's age.pdf](https://github.com/user-attachments/files/26188608/Briefing.L.Oreal.Giving.new.life.to.I.m.worth.it.in.today.s.age.pdf)
 
 # Dinsdag 17/02/2026
 
