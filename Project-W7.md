@@ -51,3 +51,105 @@ bekende TikTok challenges).
 ## Creative Pivot:
 
 <img width="1257" height="671" alt="image" src="https://github.com/user-attachments/assets/158a1b82-2981-4fdb-9f14-4203d4daa34d" />
+
+# Dinsdag 17/03/2026:
+
+## Wat kost dat eigenlijk?
+## Campagnebudget
+
+Een campagnebudget is het totale bedrag dat wordt gereserveerd om een marketingcampagne op te zetten en uit te voeren.
+
+### Drie hoofdonderdelen:
+
+**• Concept:** het creatieve idee en de strategie achter de campagne.
+**• Productie:** het maken van de benodigde materialen (video's, foto's,
+teksten, etc.).
+**• Mediabudget:** kosten voor het verspreiden van de campagne via kanalen
+(online en offline).
+
+Het bepalen van een realistisch budget voorkomt overschrijdingen en maximaliseert rendement (ROI).
+
+## Opdracht:
+
+<img width="918" height="517" alt="image" src="https://github.com/user-attachments/assets/33022c7f-cf57-4ee4-a86f-64c60128fd16" />
+
+**1. Concepting (strategie & idee)**
+
+- Campagnestrategie en doelgroepanalyse
+
+- Creatief concept (AI Beauty Advisor + confidence journey)
+
+- Script en storytelling (video, social media, billboard, poster)
+
+- Creatieve richting (visual style, tone of voice)
+
+- Copywriting (slogan “Because I’m Worth It”)
+
+- AIDA-strategie uitwerken
+
+**2. Productie (content maken)**
+
+**Visuals & Design**
+
+- Instagram carousel (4 slides ontwerpen)
+
+- Instagram Story (AI filter visual + UI design)
+
+- Billboard design (Amsterdam)
+
+**Fotografie / AI visuals**
+
+- Model (casting of AI gegenereerd)
+
+- Beauty fotografie / image generation
+
+- Editing & retouching
+
+**AI & Technologie**
+
+- AI Beauty Filter ontwikkeling (AR filter)
+
+- Integratie productadvies (lipstick/foundation)
+
+- Testen van filter op Instagram
+
+**Sonic branding**
+
+- Sonic logo (korte sound)
+
+- Background audio voor campagne
+
+**3. Media-inkoop**
+
+
+- Social media ads (Instagram, TikTok..)
+
+- Influencer samenwerkingen (beauty creators)
+
+- Digital out-of-home (billboards in steden)
+
+- QR-code activatie (naar AI tool)
+
+Outdoor
+
+Billboard plaatsing in Amsterdam (drukke locatie)
+
+Social Media
+
+Instagram advertenties (carousel + story ads)
+
+TikTok advertenties
+
+Online
+
+Link naar website / AI Beauty Advisor
+
+Eventueel influencer samenwerkingen
+
+**4. Technologie**
+
+- Ontwikkeling AI Beauty Advisor
+
+- AR virtual try-on integratie
+
+- Data-analyse & personalisatie
