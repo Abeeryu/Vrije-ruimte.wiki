@@ -300,3 +300,4 @@ Schrijf in tweetallen de mogelijk (negatieve)gevolgen op:
 **Ethiek: **Onethisch omdat het de gebruiker manipuleert.
 **Wie verantwoordelijk?** De designers / het bedrijf dat de interface heeft gemaakt.
 
+## Expermenteren met AI:
