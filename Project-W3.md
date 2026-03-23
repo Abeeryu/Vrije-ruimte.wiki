@@ -12,6 +12,8 @@ Klassiek marketing- en comunicatiemodel wat de opeenvolgende stappen van beïnvl
 
 **Action:** (Kopen maar!)
 
+**Bron:** https://leadi.nl/blog/aida-model/
+
 ## Smart Media Agency
 
 Mediabureau dat slimme technologie, data en creatieve content gebruikt om de juiste doelgroep op het juiste moment te bereiken en te activeren.
