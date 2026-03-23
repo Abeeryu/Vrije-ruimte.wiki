@@ -32,7 +32,7 @@ het schrijven van overtuigende teksten met als doel mensen aan te zetten tot act
 9.	Stijl/kleuren: animatie, licht en donker
 10.	Tone of voice: gericht op jongeren van 12-18 jaar
 
-## Donderdag 12/02/2026
+## Dinsdag 10/02/2026
 
 ## Tools
 
