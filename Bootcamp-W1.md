@@ -161,3 +161,7 @@ We gaan poster en video maken en we gaan dat gebruiken op:
 ![shared image (7)](https://github.com/user-attachments/assets/c2f26808-2f68-4a30-97af-206155277192)
 
 ![shared image (6)](https://github.com/user-attachments/assets/3e64f2e2-86a9-45bc-855a-205d6ddd6660)
+
+## Schetsen:
+
+
