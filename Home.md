@@ -1,1 +1,1 @@
-Welcome to the Vrije-ruimte wiki!
+Hier kan je mijn werk dat ik voor SMP opleiding heb gedaan zien.
