@@ -146,6 +146,7 @@ Link naar website / AI Beauty Advisor
 
 Eventueel influencer samenwerkingen
 
+
 **4. Technologie**
 
 - Ontwikkeling AI Beauty Advisor
