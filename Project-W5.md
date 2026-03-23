@@ -184,3 +184,62 @@ campagnes te maken.
 ## Tegenwordige
 
 <img width="1130" height="626" alt="Screenshot 2026-03-23 173041" src="https://github.com/user-attachments/assets/61983bab-1e50-477e-8bc5-247044ee231b" />
+
+# Donderdag 05/03/2026
+
+## Out of home:
+
+Out-of-Home (OOH) reclame omvat alle advertentievormen die consumenten buitenshuis tegenkomen in de publieke
+ruimte.
+
+Het is gericht op mensen onderweg, tijdens het reizen of winkelen.
+
+## OOH:
+
+Gericht op groot publiek (massamarketing).
+
+• Doel is meestal naamsbekendheid óf speciale campagne onder de aandacht brengen (ATTENTION)
+• Vooral geschikt voor krachtige en korte boodschappen
+• Boodschap voor iedereen gelijk (geen personalisatie).
+• Is meestal onderdeel van een grotere marketingmix.
+
+### Voordelen
+
+• Groot bereik/ Hoge zichtbaarheid
+• Je kunt het niet blokkeren
+• Hoge frequentie wat de boodschap
+versterkt
+• Locatiegebonden (targeting)
+• Hoge creatieve impact
+• Digitale flexibilieit (DOOH)
+
+### Nadelen
+
+• Grote mate van 'waste
+• Hoge opstartkosten
+• Moeilijk meetbaar
+• Beperkte boodschap
+• Regelgeving en vergunningen
+• Weers- en omgevingsinvloeden
+
+## Opdracht:
+
+<img width="1329" height="648" alt="image" src="https://github.com/user-attachments/assets/fa5a609a-f3e6-493a-a61d-18db17563997" />
+
+## DOOH ( Digital Out of Home)
+
+• Digitale schermen (LED of LCD)
+• Programmatic Buying (Zoals bij social advertsing)
+• Dynamic Creative Content (Automatisch de juiste uiting tonen op basis van externe triggers (bijv. een regenjas-advertentie zodra de eerste druppels vallen).
+• Startpunt voor Virale content (denk aan spectaculaire 3D-
+billboards die massaal gedeeld worden op TikTok)
+
+## Opdracht:
+
+<img width="1299" height="641" alt="image" src="https://github.com/user-attachments/assets/1f0883f9-a975-4f60-af27-a58c61094631" />
+
+## Het resultaat:
+
+[Out of home opdracht.docx](https://github.com/user-attachments/files/26188392/Out.of.home.opdracht.docx)
+
+
