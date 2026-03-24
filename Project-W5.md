@@ -36,6 +36,69 @@ Sonic identity = de vertaling van je merkwaarden, oorsprong en karakter in gelui
 
 Het inzetten van geluid in marketingcampagnes om aandacht en effect te creëren, zonder dat het geluid per se bijdraagt aan de lange termijn merkidentiteit.
 
+## Sonic Branding (van merk naar geluid) voor loreal
+
+**Sfeer (emotie):** Warm, empowering, luxe
+
+**Tempo:** Gemiddeld (± 100 BPM, rustig maar modern)
+
+**Instrumenten:** Piano, zachte synths, lichte strings
+
+**Stem:** Zachte vrouwelijke stem (optioneel AI)
+
+**Herkenbare elementen:** Korte rising sound, subtiele glow/shine sound
+
+## Opdracht:
+
+<img width="1334" height="694" alt="image" src="https://github.com/user-attachments/assets/83dedb97-8d1a-4ae5-babf-ce7a36c2c190" />
+
+## Sonic Identity:
+
+Waar zet mijn de Sonic Identity het beste in?
+
+**ATTENTION**
+
+Waarom?
+•	Sonic logo bouwt merkherkenning.
+•	Social is visueel druk → geluid onderscheidt.
+•	L’Oréal is een groot internationaal merk → auditieve herkenning is cruciaal.
+Hier gebruik ik de korte, krachtige sonic logo versie.
+
+## AI-tools experiementen (minimum 2):
+
+Suno
+Udio
+ElevenLabs
+
+### Prompt voor sonic identity:
+
+**Suno:**
+**Prompt 1:**
+
+Short luxury beauty sonic logo. Elegant, warm, modern and empowering mood. 95–110 BPM. Deep synth pad, soft piano, subtle electronic beat, light strings and airy vocal textures. Minimal and sophisticated. Optional warm female voice. Duration 3–5 seconds.
+
+**Prompt 2:**
+
+Short sonic logo for a luxury beauty brand like L’Oréal. Elegant, warm and empowering. 3 rising notes with soft piano, warm synth pad and light strings. Minimal, modern and sophisticated. Optional soft female vocal texture. Duration 2–3 seconds.
+
+**Prompt 3 – Luxury Beauty Theme**
+Modern luxury beauty brand theme. Elegant, warm and empowering mood. Soft piano, warm synth pads, light strings and subtle electronic beat. Tempo around 100 BPM.
+
+**Ik heb een andere AI die heet Udio gebruikt met hetzelfde prompts, maar ik kon de muziek niet downloaden.**
+**Het verschil is dat Udio de prompt als songtekst zingt, en dat wilde ik niet. De muziek zelf was wel goed, maar ik kon het niet gebruiken omdat ik het niet kon downloaden.**
+
+## Creative Piovot: Audio Marketing
+
+<img width="1002" height="754" alt="Screenshot 2026-03-23 170406" src="https://github.com/user-attachments/assets/75f7bd03-0558-40d0-8370-a0bd9444608a" />
+
+<img width="404" height="323" alt="image" src="https://github.com/user-attachments/assets/ef46b6ff-46bf-4b39-bcbf-b4c68cd0f8d1" />
+
+[Luxe Ascend.mp3](https://github.com/user-attachments/files/26187875/Luxe.Ascend.mp3)
+
+[Velvet Radiance.mp3](https://github.com/user-attachments/files/26187882/Velvet.Radiance.mp3)
+
+[Velvet Radiance (1).mp3](https://github.com/user-attachments/files/26187884/Velvet.Radiance.1.mp3)
+
 ## Opdracht:
 
 <img width="1299" height="701" alt="image" src="https://github.com/user-attachments/assets/5ef510d8-04a3-4723-86c2-6d3e785f14a4" />
@@ -99,68 +162,6 @@ L’Oréal gebruikt media en AI om persoonlijke, inclusieve en geloofwaardige be
 • Desire: persoonlijke relevantie
 • Action: try-on, scan, direct shoppen
 
-## Sonic Branding (van merk naar geluid)
-
-**Sfeer (emotie):** Warm, empowering, luxe
-
-**Tempo:** Gemiddeld (± 100 BPM, rustig maar modern)
-
-**Instrumenten:** Piano, zachte synths, lichte strings
-
-**Stem:** Zachte vrouwelijke stem (optioneel AI)
-
-**Herkenbare elementen:** Korte rising sound, subtiele glow/shine sound
-
-## Opdracht:
-
-<img width="1334" height="694" alt="image" src="https://github.com/user-attachments/assets/83dedb97-8d1a-4ae5-babf-ce7a36c2c190" />
-
-## Sonic Identity:
-
-Waar zet mijn de Sonic Identity het beste in?
-
-**ATTENTION**
-
-Waarom?
-•	Sonic logo bouwt merkherkenning.
-•	Social is visueel druk → geluid onderscheidt.
-•	L’Oréal is een groot internationaal merk → auditieve herkenning is cruciaal.
-Hier gebruik ik de korte, krachtige sonic logo versie.
-
-## AI-tools experiementen (minimum 2):
-
-Suno
-Udio
-ElevenLabs
-
-### Prompt voor sonic identity:
-
-**Suno:**
-**Prompt 1:**
-
-Short luxury beauty sonic logo. Elegant, warm, modern and empowering mood. 95–110 BPM. Deep synth pad, soft piano, subtle electronic beat, light strings and airy vocal textures. Minimal and sophisticated. Optional warm female voice. Duration 3–5 seconds.
-
-**Prompt 2:**
-
-Short sonic logo for a luxury beauty brand like L’Oréal. Elegant, warm and empowering. 3 rising notes with soft piano, warm synth pad and light strings. Minimal, modern and sophisticated. Optional soft female vocal texture. Duration 2–3 seconds.
-
-**Prompt 3 – Luxury Beauty Theme**
-Modern luxury beauty brand theme. Elegant, warm and empowering mood. Soft piano, warm synth pads, light strings and subtle electronic beat. Tempo around 100 BPM.
-
-**Ik heb een andere AI die heet Udio gebruikt met hetzelfde prompts, maar ik kon de muziek niet downloaden.**
-**Het verschil is dat Udio de prompt als songtekst zingt, en dat wilde ik niet. De muziek zelf was wel goed, maar ik kon het niet gebruiken omdat ik het niet kon downloaden.**
-
-## Creative Piovot: Audio Marketing
-
-<img width="1002" height="754" alt="Screenshot 2026-03-23 170406" src="https://github.com/user-attachments/assets/75f7bd03-0558-40d0-8370-a0bd9444608a" />
-
-<img width="404" height="323" alt="image" src="https://github.com/user-attachments/assets/ef46b6ff-46bf-4b39-bcbf-b4c68cd0f8d1" />
-
-[Luxe Ascend.mp3](https://github.com/user-attachments/files/26187875/Luxe.Ascend.mp3)
-
-[Velvet Radiance.mp3](https://github.com/user-attachments/files/26187882/Velvet.Radiance.mp3)
-
-[Velvet Radiance (1).mp3](https://github.com/user-attachments/files/26187884/Velvet.Radiance.1.mp3)
 
 # Dinsdag 03/03/2026
 
