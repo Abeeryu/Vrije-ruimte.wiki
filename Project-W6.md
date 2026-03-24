@@ -6,7 +6,11 @@ is het proces waarbij een heterogene totale markt (een grote, diverse groep mens
 
 ## Hyperpersonalisatie
 
-is de meest geavanceerde vorm van marketing en communicatie, waarbij data, kunstmatige intelligentie en real-time signalen worden gecombineerd om een individuele gebruiker een unieke, specifiek op hen toegesneden ervaring te bieden.
+Content is opgezet om op een slimme en dynamische manier bij de doelgroep terecht te komen. Content wordt met behulp van middel van slimme technologie aangepast op basis van het profiel van de gebruiker.
+
+**Dy -na - misch** (een proces of systeem) gekarakteriseerd door constante verandering, activiteit of progressie
+
+Met de dataprofielen van de gebruikers wordt met A.I. de relevante content bij de juiste persoon getoond
 
 **In welke fase van het AIDA model speelt Hyperpersonalisatie een rol??**
 
@@ -21,9 +25,7 @@ In Interest.
 
 ## Opdracht:
 
-**Kiez een onderdeel van het campgane om datadriven dynamisch te maken. Schrij de datapunten uit de content.**
-
-Dynamische social media-advertenties voor L'Oréal waarbij de content automatisch wordt aangepast op basis van gebruikersdata.
+**Kies individueel een combinatie van datpunten die je wilt gebruiken om de interesse voor de doelgroep van jouw opdrachtgever zo goed mogelijk te wekken
 
 ## Datapunten:
 
