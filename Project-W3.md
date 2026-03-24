@@ -254,8 +254,11 @@ consistentie hebt?);
 ## AI inzetten binnen AIDA
 
 • Gebruik AI om creatieve ideeën te ontwikkelen
+
 • Gebruik het om nieuwe manieren te verkennen om de doelgroep te bereiken
+
 • Gebruik menselijk oordeel en empathie
+
 • Gebruik het om processen te versnellen
 
 **Bron:** https://www.deloittedigital.com/us/en/insights/perspective/ai-in-marketing.html?
