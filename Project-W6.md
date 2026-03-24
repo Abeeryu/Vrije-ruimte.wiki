@@ -25,7 +25,7 @@ In Interest.
 
 ## Opdracht:
 
-**Kies individueel een combinatie van datpunten die je wilt gebruiken om de interesse voor de doelgroep van jouw opdrachtgever zo goed mogelijk te wekken
+Kies individueel een combinatie van datpunten die je wilt gebruiken om de interesse voor de doelgroep van jouw opdrachtgever zo goed mogelijk te wekken
 
 ## Datapunten:
 
