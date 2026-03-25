@@ -302,4 +302,10 @@ Schrijf in tweetallen de mogelijk (negatieve)gevolgen op:
 **Ethiek: **Onethisch omdat het de gebruiker manipuleert.
 **Wie verantwoordelijk?** De designers / het bedrijf dat de interface heeft gemaakt.
 
+## Schetsen:
+
+Om goed mijn idee te kunnen begrijpen heb ik een schets gemaakt om mijn idee goed te kunnen uitleggen aan anderen en ook om gericht feedback te krijgen.
+
+![WhatsApp Image 2026-03-25 at 5 06 10 PM](https://github.com/user-attachments/assets/9e222557-2e93-48b0-a41e-9ff1fc12cd44)
+
 ## Expermenteren met AI:
