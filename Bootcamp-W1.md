@@ -173,3 +173,14 @@ Door te schetsen kon ik sneller ideeën aanpassen en verbeteren voordat ik ze di
 ![WhatsApp Image 2026-03-25 at 4 23 46 PM (1)](https://github.com/user-attachments/assets/bd8e2302-ba3c-4d3b-9828-956777909a19)
 
 ![WhatsApp Image 2026-03-25 at 4 23 46 PM](https://github.com/user-attachments/assets/d4dfcca6-c5e8-4a5a-8d95-55b8736d3fc4)
+
+### Random schetsen ideeen:
+
+![WhatsApp Image 2026-03-25 at 4 36 59 PM](https://github.com/user-attachments/assets/19fb74e6-a04b-450d-82fc-aaf4a66f9ed1)
+
+![WhatsApp Image 2026-03-25 at 4 36 59 PM (1)](https://github.com/user-attachments/assets/a9cbc2b1-8210-4a28-a262-7efa7273bdcf)
+
+![WhatsApp Image 2026-03-25 at 4 36 59 PM (2)](https://github.com/user-attachments/assets/7171af09-241f-4bc0-8fe9-a659fddfe1e6)
+
+![WhatsApp Image 2026-03-25 at 4 36 59 PM (3)](https://github.com/user-attachments/assets/01aedc3f-984b-4d26-b4ae-05d7dd253acc)
+
