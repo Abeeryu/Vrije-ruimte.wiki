@@ -164,4 +164,12 @@ We gaan poster en video maken en we gaan dat gebruiken op:
 
 ## Schetsen:
 
+Ik heb geprobeerd om mijn ideeën op papier te zetten. Dit hielp mij om mijn gedachten visueel te maken en beter te begrijpen wat wel en niet werkt.
 
+Tijdens het schetsen heb ik verschillende concepten uitgeprobeerd en gekeken welke het beste past bij de doelgroep en boodschap. Ik heb gelet op compositie, beeld en hoe de boodschap overkomt.
+
+Door te schetsen kon ik sneller ideeën aanpassen en verbeteren voordat ik ze digitaal uitwerkte. Dit maakte het proces efficiënter en overzichtelijker.
+
+![WhatsApp Image 2026-03-25 at 4 23 46 PM (1)](https://github.com/user-attachments/assets/bd8e2302-ba3c-4d3b-9828-956777909a19)
+
+![WhatsApp Image 2026-03-25 at 4 23 46 PM](https://github.com/user-attachments/assets/d4dfcca6-c5e8-4a5a-8d95-55b8736d3fc4)
