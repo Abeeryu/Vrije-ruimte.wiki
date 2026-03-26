@@ -35,3 +35,34 @@ Daarna hebben we dit bespreken met de coach en dat wat heeft hij gezegd.
 Mooie concrete overeenkomst. Jullie geven zelf aan wat meer op de planning en verdeling willen letten.
 Deel ontwikkeldoelen als je elkaar daarbij kan helpen.
 Je kan de uitkomsten van de persoonlijkheidstest nog toevoegen.
+
+## 360 graden feedback 25 maart:
+
+Dit is de laatste sessie om feedback te kunnen geven aan onze teamleden.
+
+### Feedback dat ik heb ontvangen:
+
+**Van Yasar:**
+
+[Abeer.odt](https://github.com/user-attachments/files/26288789/Abeer.odt)
+
+**Van Thijs:**
+
+**Van Buck:**
+
+
+### Feedback dat ik heb gegeven:
+
+
+
+We hebben ook tips en tops gegeven wat betreft de samenwerken:
+
+![WhatsApp Image 2026-03-26 at 10 06 59 PM](https://github.com/user-attachments/assets/52435a1a-bc68-407f-94a4-6a3ba87d7111)
+
+* Ik heb binnen mijn projectgroep feedback gevraagd over onze samenwerking, communicatie en taakverdeling tijdens het project;
+
+* Deze vraag past bij Samenwerken 4.2.1 Organiseert samenwerking, reflecteert op efficiëntie en effectiviteit en stuurt bij waar nodig.
+
+* Uit de feedback kwam naar voren dat onze communicatie goed verloopt: iedereen communiceert duidelijk en op tijd over aanwezigheid en taken. Ook worden taken snel en goed uitgevoerd wanneer iemand verantwoordelijk is. De samenwerking tijdens het project, zoals bij het samenwerkingsmodel en de feedbackrondes, verliep goed en constructief. Daarnaast is het project op tijd en met goede kwaliteit afgerond en was de taakverdeling eerlijk. Per persoon werd benoemd dat Yassar goed communiceert en altijd aanwezig is, A.B.er snel reageert en goed werk levert, Thijs goed werk heeft geleverd en Abri, ondanks dat hij later aansloot, goed communiceerde en zijn taken op tijd uitvoerde.
+
+* Tegelijkertijd kwam naar voren dat er verbeterpunten zijn. Zo kan de rolverdeling duidelijker, bijvoorbeeld door vaste rollen te gebruiken zoals AI-designer of AI-marketeer. Ook kunnen we meer feedback geven op elkaars werk en beter gebruikmaken van tools zoals Trello om taken te verdelen en overzicht te houden. Daarnaast is het belangrijk om strikter met deadlines om te gaan en eisen beter te controleren. Ik vind dat we als groep sterk hebben samengewerkt en een goede basis hebben gelegd. Mijn verbeterpunten zijn om in een volgend project duidelijkere rollen af te spreken, actiever feedback te geven en een taakmanagementtool te gebruiken om overzicht en planning te verbeteren.
