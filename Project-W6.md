@@ -478,3 +478,35 @@ Instagram carousel slide for L'Oréal. Confident young woman smiling, holding he
 Model: Zelfverzekerde jonge vrouw met natuurlijke glow (zelfde vrouw op alle slides) Kleurenpalet: Goud, ivoor, zachte pastel tinten Stijl: Cinematic, luxe make-up sfeer Font: Elegant en minimalistisch Young woman using an AI beauty advisor on her phone to discover the best makeup for her skin tone. Modern beauty technology, elegant cosmetic brand style, curious and interested mood. Emotie: geïnteresseerd – twijfel – nieuwsgierig
 
 ![grok-image-4b29d88a-cb00-441d-b72b-4aa04ad87d74](https://github.com/user-attachments/assets/e9c75f61-dbcc-41d6-8b9a-d8bd058520f3)
+
+### Gemini AI:
+
+**Prompt:**
+
+Hyper-realistic luxury street billboard for L’Oréal Paris in a modern city at night, cinematic lighting, glossy magazine-quality beauty advertising.
+Attention: Bold illuminated headline on the billboard: “I’m Worth It.”
+Interest: A diverse group of confident women with authentic natural skin and powerful expressions, representing different ages and backgrounds.
+Desire: Elegant product visuals of L’Oréal skincare and makeup with subtle digital beauty interface elements suggesting personalized beauty technology.
+Action: A glowing QR code invites viewers to discover their own confidence moment and explore the campaign.
+Style: premium cosmetic advertising, minimal clean layout, soft gold and ivory color palette, empowering and modern atmosphere, vertical billboard format, cinematic urban setting.
+
+<img width="1536" height="2752" alt="Gemini_Generated_Image_7d064k7d064k7d06" src="https://github.com/user-attachments/assets/4aa90d52-db27-4c6c-b714-bd1a98d534ae" />
+
+**Prompt:**
+
+Cinematic beauty campaign video for L’Oréal Paris, modern empowering atmosphere, soft luxury lighting, natural skin textures, diverse women, high-end cosmetic commercial style.
+Attention: A young woman scrolling social media stops when she sees inspiring videos of diverse women sharing real “confidence moments” and speaking about self-worth.
+Interest: Curious and inspired, she opens an AI Beauty Advisor on her phone. The interface scans her skin and offers personalized beauty suggestions that celebrate her natural features.
+Desire: She uses an AR virtual try-on in the mirror to test lipstick and foundation. The makeup enhances her natural beauty and her confidence grows. Subtle words appear: authenticity, opportunity, security, community.
+Action: She smiles confidently and shares her own “confidence moment” online, inspiring others. Final frame shows the L’Oréal logo with the powerful message: “I’m Worth It.”
+Style: cinematic storytelling, emotional journey from curiosity to confidence, modern social media aesthetic, elegant and empowering tone.
+
+https://github.com/user-attachments/assets/c448a494-556c-45e4-b870-dfd491468a12
+
+**Prompt:**
+
+Luxury L’Oréal skincare advertising style, Parisian elegance, minimal clean layout, soft gold and ivory palette, ultra-realistic, cinematic lighting, glossy magazine-quality, vertical format, premium cosmetic branding, professional photography, consistent typography, visually cohesive style.
+ L’Oréal serum bottle, small QR code at the bottom, text: “Discover your perfect routine – Scan the code or shop now!” Include iconic slogan “I’m Worth It.” Clean, minimal, premium design.
+dont add before and after
+
+<img width="1536" height="2752" alt="Gemini_Generated_Image_4gf1hx4gf1hx4gf1" src="https://github.com/user-attachments/assets/fdf295a7-db95-4c5f-ae45-b84796f8ea30" />
