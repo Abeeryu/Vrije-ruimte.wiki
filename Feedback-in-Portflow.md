@@ -223,3 +223,157 @@ Leren hoe ik prompts voor nieuwe AI-tools kan formuleren via ChatGPT.
 - Bronnenlijst bijhouden en AI-prompts documenteren.
 
 - Experimenteer met ChatGPT om prompts te maken voor andere AI-tools en nieuwe toepassingen.
+
+## W6, Eerste feedback:
+
+**• Wat is jouw (leer)vraag en aan wie heb je deze gesteld?**
+
+Mijn leervraag was: “Is mijn Poster goed genoeg”
+Ik heb deze vraag aan Bram gesteld tijdens de les.
+
+**• Bij welk gedragscriterium past jouw (leer)vraag?**
+
+Deze vraag past goed bij 4.3.1 Communiceren, omdat ik actief feedback heb gevraagd, heb geluisterd naar de mening van een ander en mijn werk wilde verbeteren door door te vragen.
+Daarnaast past het ook bij 4.5.2 Lerend vermogen, omdat ik feedback gebruik om mijn werk verder te ontwikkelen.
+
+**• Welke feedback, feed-up of feedforward heb je ontvangen op jouw (leer)vraag?**
+
+Feed-back:
+Bram gaf aan dat mijn poster een duidelijk concept is.
+
+Feed-forward:
+
+Ik moet mijn poster visueel sterker maken door meer beeld en minder tekst te gebruiken.
+
+**• Reflecteer op jouw proces en leerdoelen (zie je POP): wat ging goed, wat kan beter en hoe vertaal je dat naar concrete verbeterpunten?**
+
+Wat ging goed:
+
+- Mijn concept en boodschap zijn duidelijk.
+
+- Ik heb zelfstandig een eerste ontwerp gemaakt.
+
+Wat kan beter:
+
+- Meer text.
+
+- De visuele uitstraling kan sterker en professioneler.
+
+## W6, Tweede feedback:
+
+**• Wat is jouw (leer)vraag en aan wie heb je deze gesteld?**
+
+Mijn leervraag was: “Sluit mijn campagne goed aan bij de doelgroep en het AIDA-model?”
+
+Ik heb deze vraag aan een medestudent gesteld tijdens een feedbackmoment.
+
+**• Bij welk gedragscriterium past jouw (leer)vraag?**
+
+Deze vraag past bij 4.4.1 Probleemoplossend vermogen, omdat ik mijn concept analyseer en wil verbeteren op basis van feedback.
+
+Ook past het bij 4.3.1 Communiceren, omdat ik actief feedback ophaal en verifieer of mijn idee goed is.
+
+**• Welke feedback, feed-up of feedforward heb je ontvangen op jouw (leer)vraag?**
+
+Feed-back:
+
+Mijn campagne sluit goed aan bij het AIDA-model en heeft een duidelijke opbouw.
+
+Feed-forward:
+
+- De overgang tussen de fases (Attention → Action) kan nog duidelijker.
+
+- De call-to-action mag sterker en opvallender.
+
+**• Reflecteer op jouw proces en leerdoelen (zie je POP): wat ging goed, wat kan beter en hoe vertaal je dat naar concrete verbeterpunten?**
+
+Wat ging goed:
+
+- Ik heb het AIDA-model goed toegepast.
+
+- Mijn campagne heeft een logisch en duidelijk verhaal.
+
+Wat kan beter:
+
+- De verbinding tussen de fases kan sterker.
+
+- De actie (CTA) moet duidelijker en overtuigender.
+
+## W7, Eerste feedback:
+
+**• Wat is jouw (leer)vraag en aan wie heb je deze gesteld?**
+
+Mijn leervraag was: “Is mijn gebruik van AI (zoals Grok) duidelijk uitgelegd in mijn project?”
+
+Ik heb deze vraag aan een medestudent gesteld tijdens een feedbackmoment.
+
+**• Bij welk gedragscriterium past jouw (leer)vraag?**
+
+Deze vraag past bij 4.3.3 Communiceren, omdat ik mijn werk duidelijk en professioneel wil documenteren.
+
+Ook past het bij 4.5.2 Lerend vermogen, omdat ik mijn gebruik van nieuwe tools reflecteer en verbeter.
+
+**• Welke feedback, feed-up of feedforward heb je ontvangen op jouw (leer)vraag?**
+
+Feed-back:
+
+Het is duidelijk dat ik AI heb gebruikt in mijn project.
+
+Feed-forward:
+
+- Voeg prompts toe om je werk inzichtelijk te maken.
+
+- Laat zien waarom je bepaalde tools hebt gekozen.
+
+**• Reflecteer op jouw proces en leerdoelen (zie je POP): wat ging goed, wat kan beter en hoe vertaal je dat naar concrete verbeterpunten?**
+
+Wat ging goed:
+
+- Ik heb AI-tools actief toegepast in mijn project.
+
+- Mijn eindresultaat is duidelijk zichtbaar.
+
+Wat kan beter:
+
+- Mijn proces en keuzes zijn nog niet volledig uitgelegd.
+
+## W7, Tweede feedback:
+
+**• Wat is jouw (leer)vraag en aan wie heb je deze gesteld?**
+
+Mijn leervraag was: “Werken mijn prompts goed om consistente AI-beelden te genereren voor mijn campagne?”
+
+Ik heb deze vraag aan een medestudent gesteld tijdens de les.
+
+**• Bij welk gedragscriterium past jouw (leer)vraag?**
+
+Deze vraag past goed bij 4.5.2 Lerend vermogen, omdat ik actief experimenteer met nieuwe AI-tools en mijn vaardigheden ontwikkel.
+
+Ook past het bij 4.4.1 Probleemoplossend vermogen, omdat ik mijn prompts analyseer en verbeter om betere resultaten te krijgen.
+
+**• Welke feedback, feed-up of feedforward heb je ontvangen op jouw (leer)vraag?**
+
+Feed-back:
+De beelden zijn van goede kwaliteit en passen bij het concept.
+
+Feed-forward:
+
+- Gebruik meer specifieke beschrijvingen in je prompts (bijv. licht, stijl, camera).
+
+- Zorg voor consistentie door dezelfde keywords te herhalen.
+
+- Werk met een vaste prompt-structuur.
+
+**• Reflecteer op jouw proces en leerdoelen (zie je POP): wat ging goed, wat kan beter en hoe vertaal je dat naar concrete verbeterpunten?**
+
+Wat ging goed:
+
+- Ik heb actief geëxperimenteerd met AI-tools.
+
+- Mijn visuals sluiten goed aan bij het concept.
+
+Wat kan beter:
+
+- Mijn prompts zijn nog niet altijd consistent.
+
+- Ik werk nog niet gestructureerd genoeg.
