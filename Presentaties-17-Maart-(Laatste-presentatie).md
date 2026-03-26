@@ -14,6 +14,10 @@ We hebben nog een keer feedback gegeven en ontvangen.
 
 [Feedback papieren 17 maart.docx](https://github.com/user-attachments/files/26257396/Feedback.papieren.17.maart.docx)
 
+## Feedback dat ik heb van mijn docent ontvangen:
+
+![WhatsApp Image 2026-03-26 at 1 52 33 AM](https://github.com/user-attachments/assets/c38be3dd-a896-44f8-84a7-b92ee03fb475)
+
 ## Feedback dat ik heb gegeven:
 
 ![WhatsApp Image 2026-03-26 at 1 49 34 AM (3)](https://github.com/user-attachments/assets/b4804fd8-fb1e-4c24-9e9d-204ee9d678cb)
