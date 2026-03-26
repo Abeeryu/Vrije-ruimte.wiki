@@ -6,4 +6,20 @@
 
 We moesten vandaag het laatste presentatie van het werk doen en onze werk inleveren.
 
-Ik heb het feedback dat ik van de 
+Ik heb het feedback dat ik van de product demo ontvangen uitgewerkt om mijn werk beter te maken.
+
+We hebben nog een keer feedback gegeven en ontvangen.
+
+## Feedback dat we hebben ontvangen:
+
+[Feedback papieren 17 maart.docx](https://github.com/user-attachments/files/26257396/Feedback.papieren.17.maart.docx)
+
+## Feedback dat ik heb gegeven:
+
+![WhatsApp Image 2026-03-26 at 1 49 34 AM (3)](https://github.com/user-attachments/assets/b4804fd8-fb1e-4c24-9e9d-204ee9d678cb)
+
+![WhatsApp Image 2026-03-26 at 1 49 34 AM (2)](https://github.com/user-attachments/assets/91824eea-2ed2-4450-9ce9-ffec89da0915)
+
+![WhatsApp Image 2026-03-26 at 1 49 34 AM (1)](https://github.com/user-attachments/assets/2f6fb301-b754-42eb-b2f7-3d6529b2cfa3)
+
+![WhatsApp Image 2026-03-26 at 1 49 34 AM](https://github.com/user-attachments/assets/dc6ee044-cd82-4324-ae02-b70b9cd39085)
