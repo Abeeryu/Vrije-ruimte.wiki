@@ -13,8 +13,6 @@ Groot file ik kan hem niet uploaden.
 ## Wat heb ik ingeleverd:
 
 [L’Oréal “Glow Your Confidence”.pdf](https://github.com/user-attachments/files/26300018/L.Oreal.Glow.Your.Confidence.pdf)
-[L’Oréal “Glow Your Confidence”.pdf](https://github.com/user-attachments/files/26300018/L.Oreal.Glow.Your.Confidence.pdf)
-
 
 Ik heb het feedback dat ik van de product demo ontvangen uitgewerkt om mijn werk beter te maken.
 
