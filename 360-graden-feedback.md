@@ -46,7 +46,17 @@ Dit is de laatste sessie om feedback te kunnen geven aan onze teamleden.
 
 [Abeer.odt](https://github.com/user-attachments/files/26288789/Abeer.odt)
 
+[Thijs.odt](https://github.com/user-attachments/files/26300517/Thijs.odt)
+
+[Buck.docx](https://github.com/user-attachments/files/26300523/Buck.docx)
+
 **Van Thijs:**
+
+[360 graden- feedback Abeer.docx](https://github.com/user-attachments/files/26300490/360.graden-.feedback.Abeer.docx)
+
+[360 graden- feedback Buck.docx](https://github.com/user-attachments/files/26300505/360.graden-.feedback.Buck.docx)
+
+[360 graden- feedback Yasar.docx](https://github.com/user-attachments/files/26300508/360.graden-.feedback.Yasar.docx)
 
 **Van Buck:**
 
