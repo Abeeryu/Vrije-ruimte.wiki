@@ -34,6 +34,14 @@ We hebben beginnen met een de styleguide voor onze bedrijf te maken. We hebben e
 
 [Mozaik Styleguide.pdf](https://github.com/user-attachments/files/26183211/Mozaik.Styleguide.pdf)
 
+### Smart media agency Website:
+
+We hebben ook een website gemaakt over onze agency
+
+mozaik-visual-voice.lovable.app
+
+Op **lovable.com** kan ik een website maken met 1 prompt
+
 Daarna hebben we een overeenkomst gemaakt
 
 ### Samenwerkingsovereenkomst:
