@@ -11,6 +11,9 @@ Tijdens dit project werkten we in een team van vier aan het opzetten van een sma
 ## Teamleden:
 
 Abeer
+
 Thijs
+
 Buck
+
 Yasar
