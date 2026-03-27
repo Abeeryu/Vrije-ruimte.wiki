@@ -53,7 +53,17 @@ Dit is de laatste sessie om feedback te kunnen geven aan onze teamleden.
 
 ### Feedback dat ik heb gegeven:
 
+**Aan Yasar:**
 
+[360 graden - Yasar.docx](https://github.com/user-attachments/files/26291161/360.graden.-.Yasar.docx)
+
+**Aan Thijs:**
+
+[360 graden - Thijs.docx](https://github.com/user-attachments/files/26291164/360.graden.-.Thijs.docx)
+
+**Aan Buck:**
+
+[360 graden - Buck.docx](https://github.com/user-attachments/files/26291165/360.graden.-.Buck.docx)
 
 We hebben ook tips en tops gegeven wat betreft de samenwerken:
 
