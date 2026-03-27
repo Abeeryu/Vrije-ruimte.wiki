@@ -52,14 +52,19 @@ Dit is de laatste sessie om feedback te kunnen geven aan onze teamleden.
 
 **Van Thijs:**
 
-[360 graden- feedback Abeer.docx](https://github.com/user-attachments/files/26300490/360.graden-.feedback.Abeer.docx)
+[360 graden- feedback Abeer (1).docx](https://github.com/user-attachments/files/26307004/360.graden-.feedback.Abeer.1.docx)
 
-[360 graden- feedback Buck.docx](https://github.com/user-attachments/files/26300505/360.graden-.feedback.Buck.docx)
+[360 graden- feedback Buck (1).docx](https://github.com/user-attachments/files/26307012/360.graden-.feedback.Buck.1.docx)
 
-[360 graden- feedback Yasar.docx](https://github.com/user-attachments/files/26300508/360.graden-.feedback.Yasar.docx)
+[360 graden- feedback Yasar (1).docx](https://github.com/user-attachments/files/26307021/360.graden-.feedback.Yasar.1.docx)
 
 **Van Buck:**
 
+[360 graden- feedback Abeer (2).docx](https://github.com/user-attachments/files/26307040/360.graden-.feedback.Abeer.2.docx)
+
+[360 graden- feedback Thijs.docx](https://github.com/user-attachments/files/26307036/360.graden-.feedback.Thijs.docx)
+
+[360 graden- feedback Yasar (2).docx](https://github.com/user-attachments/files/26307045/360.graden-.feedback.Yasar.2.docx)
 
 ### Feedback dat ik heb gegeven:
 
