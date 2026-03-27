@@ -38,7 +38,7 @@ We hebben beginnen met een de styleguide voor onze bedrijf te maken. We hebben e
 
 We hebben ook een website gemaakt over onze agency
 
-mozaik-visual-voice.lovable.app
+[mozaik-visual-voice.lovable.app](https://mozaik-visual-voice.lovable.app/)
 
 Op **lovable.com** kan ik een website maken met 1 prompt
 
