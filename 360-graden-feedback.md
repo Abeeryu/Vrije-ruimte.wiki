@@ -67,7 +67,7 @@ Dit is de laatste sessie om feedback te kunnen geven aan onze teamleden.
 
 We hebben ook tips en tops gegeven wat betreft de samenwerken:
 
-![WhatsApp Image 2026-03-26 at 10 06 59 PM](https://github.com/user-attachments/assets/52435a1a-bc68-407f-94a4-6a3ba87d7111)
+![WhatsApp Image 2026-03-27 at 12 57 08 AM](https://github.com/user-attachments/assets/8ebbbb99-e020-477b-b6ea-0c9b5b2dc78c)
 
 * Ik heb binnen mijn projectgroep feedback gevraagd over onze samenwerking, communicatie en taakverdeling tijdens het project;
 
