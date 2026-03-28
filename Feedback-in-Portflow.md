@@ -66,43 +66,6 @@ Wat beter kan, is dat ik mijn werkproces duidelijker moet documenteren in mijn p
 
 ## W3, Eerste feedback:
 
-• Wat is jouw (leer)vraag en aan wie heb je deze gesteld?
-
-Mijn leervraag was: “Is onze bedrijfsstijlguide duidelijk, overzichtelijk en gebruiksvriendelijk, en wat kan ik verbeteren?”
-Buck heeft deze vraag aan Martijn gested tijdens het feedbackmoment.
-
-• Bij welke gedragscriterium past jouw (leer)vraag?
-
-Deze vraag past goed bij 2.2: Houdt bij het uitwerken van het beroepsvraagstuk rekening met de wensen en behoeften van de doelgroep en opdrachtgever.
-
-• Welke feedback, feed-up of feedforward heb je ontvangen op jouw (leer)vraag?
-
-Feed-back: De docent gaf aan dat het er goed uitziet, de kleuren goed zijn gebruikt en alles duidelijk is weergegeven.
-
-Feed-forward: Het onderdeel “Privacy” moet verder uitgewerkt worden zodat het sterker en duidelijker wordt.
-
-• Reflecteer op jouw proces en leerdoelen (zie je POP): wat ging goed, wat kan beter en hoe vertaal je dat naar concrete verbeterpunten?
-
-Wat ging goed:
-
-De kleuren zijn goed en consequent toegepast.
-
-De opmaak en structuur van de stijlguide zijn duidelijk en overzichtelijk.
-
-Wat kan beter:
-
-Het kopje “Privacy” is nog te summier en moet concreter en duidelijker worden gemaakt.
-
-**Concrete verbeterpunten:**
-
-- Het onderdeel “Privacy” verder uitwerken met duidelijke richtlijnen.
-
-- Voorbeelden of best practices toevoegen om de toepassing duidelijk te maken.
-
-- De opmaak zo aanpassen dat het onderdeel visueel sterker aanwezig is.
-
-## W3, Tweede feedback:
-
 **• Wat is jouw (leer)vraag en aan wie heb je deze gesteld?**
 
 Mijn leervraag was: “Is onze bedrijfsstijlguide duidelijk, overzichtelijk en gebruiksvriendelijk, en wat kan ik verbeteren?”
