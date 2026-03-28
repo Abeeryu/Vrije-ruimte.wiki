@@ -48,6 +48,14 @@ bekende TikTok challenges).
 • Foto’s of video’s waarbij het product subtiel aanwezig is in een authentieke, mooie setting (bijvoorbeeld een koffiemerk in een rommelige maar gezellige studentenkamer).
 • De kracht: Het voelt niet als reclame, maar als een inspirerende post die toevallig een product bevat.
 
+## Wat heb ik gedaan voor UGC:
+
+Voor Loreal past het de eerste vorm van UGC (Visual Reviews & Testimonials). Ik heb voor (Action) fase een instagram story gemaakt.
+
+![grok-image-ee1b7adc-a9a1-4c5d-93fe-df79d5570495](https://github.com/user-attachments/assets/cf230331-f231-4c28-9299-2779c8415176)
+
+Ik heb CTA’s gebruikt om mensen te stimuleren om zijn glow te delen: “Try the AI Beauty Filter →”, “Share your glow →”. Hier gaan gebruikers zijn ervaring met andere mensen delen.
+
 ## Creative Pivot:
 
 <img width="1257" height="671" alt="image" src="https://github.com/user-attachments/assets/158a1b82-2981-4fdb-9f14-4203d4daa34d" />
