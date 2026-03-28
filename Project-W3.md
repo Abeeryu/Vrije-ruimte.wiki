@@ -32,7 +32,7 @@ We hebben beginnen met een de styleguide voor onze bedrijf te maken. We hebben e
 
 ### Smart Media Agency brand guide:
 
-[Mozaik Styleguide.pdf](https://github.com/user-attachments/files/26183211/Mozaik.Styleguide.pdf)
+[Mozaik brand guide.pdf](https://github.com/user-attachments/files/26183211/Mozaik.Styleguide.pdf)
 
 ### Smart media agency Website:
 
