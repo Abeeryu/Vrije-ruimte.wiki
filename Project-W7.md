@@ -173,16 +173,4 @@ Technologie: €15.000 – €40.000
 
 **Totale campagne (indicatie): €70.000 – €200.000+**
 
-## Opdracht:
 
-<img width="999" height="445" alt="image" src="https://github.com/user-attachments/assets/e1130eb6-540e-4b16-a9f2-a9b76c50eaac" />
-
-[budget-template.docx](https://github.com/user-attachments/files/26196087/budget-template.docx)
-
-## Opdracht:
-
-<img width="984" height="629" alt="Screenshot 2026-03-23 230326" src="https://github.com/user-attachments/assets/845f874d-b6cb-4872-a86c-7e60959eea45" />
-
-<img width="949" height="546" alt="image" src="https://github.com/user-attachments/assets/fd855443-af0d-4f43-8b4b-86e863a16a69" />
-
-<img width="1023" height="295" alt="image" src="https://github.com/user-attachments/assets/579b431b-3bb5-4ac7-8f2f-35294f60482d" />
