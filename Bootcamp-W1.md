@@ -109,7 +109,7 @@ Voor deze campagne zijn verschillende creatieve ideeën bedacht om het probleem 
 1. Jongere zegt: ik vape alleen soms, dan het verschijnt dat hij op elke pauze op school, in park, op busstations, steads vaker vapen.
 2. Zonder vape: kind active en vrolijk. Met vape: kind moe en chagrijnig.
 
-## Pivot:
+## Creative Pivot:
 Week 1: Maakt het lokaal (Amsterdam) zonder cliché. 3 lokale haakjes.
 Week 2: Alleen zwart-wit visuals toegestaan. Maak 1 stijlregel die dit sterker
 maakt. Licht toe in 1 zin.
